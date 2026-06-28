@@ -1,7 +1,7 @@
 # MissionAnalytics
 
 <p align="center">
-  <img src="assets/brand/missionanalytics-doc-logo.svg" alt="MissionAnalytics logo" width="520">
+  <img src="assets/brand/mission-node-heart.svg" alt="MissionAnalytics logo" width="140">
 </p>
 
 **MissionAnalytics** - система продуктовой аналитики для приложений, где отчеты можно смотреть не только в таблицах и графиках, но и прямо на интерактивных экранах продукта.
@@ -121,14 +121,7 @@ Firebase Analytics отлично собирает события и строи�
 
 Векторные ассеты находятся в [`assets/brand`](assets/brand):
 
-- [`mission-line-heart.svg`](assets/brand/mission-line-heart.svg) - минималистичный знак: сердце из угловатой аналитической линии с круглыми узлами;
-- [`mission-analytics-line-heart.svg`](assets/brand/mission-analytics-line-heart.svg) - минималистичный логотип `mission-analytics`;
-- [`mission-heart.svg`](assets/brand/mission-heart.svg) - знак Mission;
-- [`mission-heart-windows-appbar.svg`](assets/brand/mission-heart-windows-appbar.svg) - компактный знак для Windows app bar, taskbar и launcher;
-- [`mission-heart-windows-appbar-monochrome.svg`](assets/brand/mission-heart-windows-appbar-monochrome.svg) - монохромный glyph для системных панелей и темных поверхностей;
-- [`missionanalytics-logo.svg`](assets/brand/missionanalytics-logo.svg) - логотип MissionAnalytics;
-- [`missionanalytics-doc-logo.svg`](assets/brand/missionanalytics-doc-logo.svg) - прозрачный логотип для README, документации и светлых страниц;
-- [`social-preview.svg`](assets/brand/social-preview.svg) - обложка для README, сайта и публикаций.
+- [`mission-node-heart.svg`](assets/brand/mission-node-heart.svg) - основной знак MissionAnalytics: сердце из плавной аналитической линии с семью смысловыми узлами, золотым инсайтом в центре и лазуритовой глубиной в нижней точке. Прозрачный фон, читается на светлых и темных поверхностях.
 
 ## Статус
 
