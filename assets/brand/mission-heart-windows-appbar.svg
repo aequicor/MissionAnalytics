@@ -1,0 +1,25 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Mission Windows app bar line heart icon</title>
+  <desc id="desc">A compact Windows app bar icon where the heart is built from straight analytics line segments and round data nodes.</desc>
+  <defs>
+    <linearGradient id="tileGradient" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <filter id="tileShadow" x="14" y="15" width="228" height="228" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#172554" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <g filter="url(#tileShadow)">
+    <rect x="24" y="24" width="208" height="208" rx="52" fill="url(#tileGradient)"/>
+  </g>
+  <polyline points="49,108 88,66 128,112 168,66 207,106" stroke="#E0F2FE" stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="3"/>
+  <polyline points="49,108 80,151 128,209 184,156" stroke="#38BDF8" stroke-width="14" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="3"/>
+  <circle cx="49" cy="108" r="9" fill="#172554" stroke="#BAE6FD" stroke-width="6"/>
+  <circle cx="88" cy="66" r="10" fill="#172554" stroke="#E0F2FE" stroke-width="7"/>
+  <circle cx="128" cy="112" r="12" fill="#D4AF37" stroke="#F8FAFC" stroke-width="6"/>
+  <circle cx="168" cy="66" r="10" fill="#172554" stroke="#E0F2FE" stroke-width="7"/>
+  <circle cx="207" cy="106" r="8" fill="#172554" stroke="#E0F2FE" stroke-width="6"/>
+  <circle cx="184" cy="156" r="8" fill="#172554" stroke="#BAE6FD" stroke-width="6"/>
+  <circle cx="128" cy="209" r="10" fill="#172554" stroke="#F8FAFC" stroke-width="6"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Mission monochrome line heart glyph</title>
+  <desc id="desc">A one-color heart glyph built from straight analytics line segments and round data nodes.</desc>
+  <polyline points="6,13.5 11,8 16,13.8 21,8 26,13.3" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="3"/>
+  <polyline points="6,13.5 10,18.8 16,26 23,19.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="3"/>
+  <circle cx="6" cy="13.5" r="1.25" fill="#FFFFFF"/>
+  <circle cx="11" cy="8" r="1.35" fill="#FFFFFF"/>
+  <circle cx="16" cy="13.8" r="1.55" fill="#FFFFFF"/>
+  <circle cx="21" cy="8" r="1.35" fill="#FFFFFF"/>
+  <circle cx="16" cy="26" r="1.4" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Mission line heart</title>
+  <desc id="desc">A lapis heart built from straight analytics line segments with round data nodes.</desc>
+  <defs>
+    <linearGradient id="lineGradient" x1="46" y1="62" x2="208" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.45" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <polyline points="46,108 88,62 128,112 168,62 208,104" stroke="url(#lineGradient)" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="3"/>
+  <polyline points="46,108 80,154 128,214 184,156" stroke="url(#lineGradient)" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="3"/>
+  <circle cx="46" cy="108" r="12" fill="#F8FAFC" stroke="#38BDF8" stroke-width="8"/>
+  <circle cx="88" cy="62" r="13" fill="#F8FAFC" stroke="#2563EB" stroke-width="8"/>
+  <circle cx="128" cy="112" r="14" fill="#D4AF37" stroke="#F8FAFC" stroke-width="7"/>
+  <circle cx="168" cy="62" r="13" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="8"/>
+  <circle cx="208" cy="104" r="11" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="7"/>
+  <circle cx="184" cy="156" r="11" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="7"/>
+  <circle cx="128" cy="214" r="13" fill="#172554" stroke="#F8FAFC" stroke-width="7"/>
+</svg>

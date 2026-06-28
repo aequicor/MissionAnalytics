@@ -1,0 +1,23 @@
+<svg width="980" height="240" viewBox="0 0 980 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">mission-analytics documentation logo</title>
+  <desc id="desc">A transparent documentation logo with a heart built from straight analytics line segments and round data nodes.</desc>
+  <defs>
+    <linearGradient id="lineGradient" x1="38" y1="60" x2="196" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.45" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <polyline points="38,99 76,60 118,106 160,60 196,98" stroke="url(#lineGradient)" stroke-width="13" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="3"/>
+  <polyline points="38,99 70,142 118,205 172,151" stroke="url(#lineGradient)" stroke-width="13" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="3"/>
+  <circle cx="38" cy="99" r="10" fill="#F8FAFC" stroke="#38BDF8" stroke-width="7"/>
+  <circle cx="76" cy="60" r="11" fill="#F8FAFC" stroke="#2563EB" stroke-width="7"/>
+  <circle cx="118" cy="106" r="12" fill="#D4AF37" stroke="#F8FAFC" stroke-width="6"/>
+  <circle cx="160" cy="60" r="11" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="7"/>
+  <circle cx="196" cy="98" r="9" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="6"/>
+  <circle cx="172" cy="151" r="9" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="6"/>
+  <circle cx="118" cy="205" r="11" fill="#172554" stroke="#F8FAFC" stroke-width="6"/>
+  <text x="258" y="122" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="60" font-weight="760" fill="#111827">mission</text>
+  <text x="484" y="122" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="60" font-weight="760" fill="#1D4ED8">-analytics</text>
+  <text x="262" y="162" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="560" fill="#475569">interactive analytics for Markdown-powered product screens</text>
+</svg>

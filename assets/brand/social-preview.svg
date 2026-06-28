@@ -1,0 +1,88 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">MissionAnalytics social preview</title>
+  <desc id="desc">Social preview showing interactive analytics on product screens.</desc>
+  <defs>
+    <linearGradient id="pageBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.6" stop-color="#EEF6FF"/>
+      <stop offset="1" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="heartGradient" x1="65" y1="58" x2="191" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.45" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <radialGradient id="heartHighlight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(98 82) rotate(52) scale(86 60)">
+      <stop offset="0" stop-color="#E0F2FE" stop-opacity="0.76"/>
+      <stop offset="0.52" stop-color="#7DD3FC" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#172554" flood-opacity="0.14"/>
+    </filter>
+    <filter id="smallShadow" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#172554" flood-opacity="0.12"/>
+    </filter>
+    <clipPath id="heartClip">
+      <path d="M128 218C112.5 203.3 95.1 190.2 78.4 176.3C50 152.7 27.6 128.2 27.6 93C27.6 57.2 52.2 31.7 84.5 31.7C103 31.7 118.6 40.7 128 55.7C137.4 40.7 153 31.7 171.5 31.7C203.8 31.7 228.4 57.2 228.4 93C228.4 128.2 206 152.7 177.6 176.3C160.9 190.2 143.5 203.3 128 218Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="url(#pageBg)"/>
+  <rect x="70" y="58" width="1060" height="514" rx="36" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <g transform="translate(90 74)">
+    <path d="M128 218C112.5 203.3 95.1 190.2 78.4 176.3C50 152.7 27.6 128.2 27.6 93C27.6 57.2 52.2 31.7 84.5 31.7C103 31.7 118.6 40.7 128 55.7C137.4 40.7 153 31.7 171.5 31.7C203.8 31.7 228.4 57.2 228.4 93C228.4 128.2 206 152.7 177.6 176.3C160.9 190.2 143.5 203.3 128 218Z" fill="url(#heartGradient)"/>
+    <path d="M128 218C112.5 203.3 95.1 190.2 78.4 176.3C50 152.7 27.6 128.2 27.6 93C27.6 57.2 52.2 31.7 84.5 31.7C103 31.7 118.6 40.7 128 55.7C137.4 40.7 153 31.7 171.5 31.7C203.8 31.7 228.4 57.2 228.4 93C228.4 128.2 206 152.7 177.6 176.3C160.9 190.2 143.5 203.3 128 218Z" fill="url(#heartHighlight)"/>
+    <g clip-path="url(#heartClip)">
+      <path d="M56 128C87 111 117 112 145 130C173 148 201 148 226 128" stroke="#BAE6FD" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+      <path d="M62 166C91 151 119 153 146 168C174 184 203 182 228 162" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" opacity="0.22"/>
+      <circle cx="83" cy="75" r="5" fill="#D4AF37"/>
+      <circle cx="188" cy="86" r="5" fill="#FACC15"/>
+      <circle cx="199" cy="132" r="4" fill="#D4AF37"/>
+      <path d="M154 110L163 104L170 113L160 120L154 110Z" fill="#FACC15"/>
+    </g>
+    <path d="M128 218C112.5 203.3 95.1 190.2 78.4 176.3C50 152.7 27.6 128.2 27.6 93C27.6 57.2 52.2 31.7 84.5 31.7C103 31.7 118.6 40.7 128 55.7C137.4 40.7 153 31.7 171.5 31.7C203.8 31.7 228.4 57.2 228.4 93C228.4 128.2 206 152.7 177.6 176.3C160.9 190.2 143.5 203.3 128 218Z" stroke="#E0F2FE" stroke-width="5" stroke-opacity="0.74"/>
+  </g>
+  <g transform="translate(352 96)">
+    <text x="0" y="48" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="54" font-weight="780" fill="#111827">Mission<tspan fill="#1D4ED8">Analytics</tspan></text>
+    <text x="0" y="100" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="27" font-weight="520" fill="#475569">Аналитика, которую можно исследовать прямо на экранах продукта</text>
+  </g>
+  <g filter="url(#shadow)" transform="translate(370 238)">
+    <rect x="0" y="0" width="664" height="260" rx="24" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <rect x="0" y="0" width="664" height="54" rx="24" fill="#F8FAFC"/>
+    <rect x="0" y="40" width="664" height="14" fill="#F8FAFC"/>
+    <circle cx="34" cy="27" r="7" fill="#FCA5A5"/>
+    <circle cx="58" cy="27" r="7" fill="#FDE68A"/>
+    <circle cx="82" cy="27" r="7" fill="#86EFAC"/>
+    <text x="114" y="35" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#64748B">checkout.md</text>
+    <rect x="36" y="82" width="244" height="28" rx="8" fill="#E0F2FE"/>
+    <rect x="36" y="126" width="168" height="16" rx="8" fill="#E2E8F0"/>
+    <rect x="36" y="156" width="214" height="16" rx="8" fill="#E2E8F0"/>
+    <rect x="36" y="192" width="246" height="46" rx="13" fill="#1D4ED8"/>
+    <text x="105" y="222" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="760" fill="#FFFFFF">Оплатить</text>
+    <rect x="356" y="82" width="270" height="156" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="384" y="118" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="760" fill="#111827">Статистика экрана</text>
+    <text x="384" y="152" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="620" fill="#64748B">views</text>
+    <text x="554" y="152" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="780" fill="#1D4ED8">12.4k</text>
+    <text x="384" y="186" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="620" fill="#64748B">conversion</text>
+    <text x="561" y="186" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="780" fill="#0F766E">41%</text>
+    <text x="384" y="220" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="620" fill="#64748B">drop-off</text>
+    <text x="565" y="220" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="780" fill="#92400E">9%</text>
+  </g>
+  <g filter="url(#smallShadow)" transform="translate(212 384)">
+    <rect x="0" y="0" width="278" height="136" rx="20" fill="#172554"/>
+    <path d="M238 52L268 64L238 76V52Z" fill="#172554"/>
+    <text x="24" y="38" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="780" fill="#FFFFFF">pay_button</text>
+    <text x="24" y="72" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="620" fill="#BAE6FD">clicks</text>
+    <text x="196" y="72" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="780" fill="#FFFFFF">4.8k</text>
+    <text x="24" y="104" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="620" fill="#BAE6FD">success after tap</text>
+    <text x="202" y="104" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="780" fill="#2DD4BF">73%</text>
+  </g>
+  <g transform="translate(92 532)">
+    <rect x="0" y="0" width="186" height="38" rx="19" fill="#E0F2FE"/>
+    <text x="22" y="25" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="760" fill="#1D4ED8">Markdown screens</text>
+    <rect x="204" y="0" width="190" height="38" rx="19" fill="#CCFBF1"/>
+    <text x="226" y="25" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="760" fill="#0F766E">Interactive UI stats</text>
+    <rect x="412" y="0" width="146" height="38" rx="19" fill="#FEF3C7"/>
+    <text x="434" y="25" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="760" fill="#92400E">Safe analytics</text>
+  </g>
+</svg>
